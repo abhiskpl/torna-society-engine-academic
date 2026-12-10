@@ -1,0 +1,322 @@
+category_code,expense_date,amount,payment_mode,reference_no,description,recorded_by_email
+MANAGER_SALARY,2023-04-09,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-04-18,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-04-13,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-04-27,10150.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-04-06,17210.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-04-20,29953.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-05-11,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-05-14,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-05-12,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-05-20,8584.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-05-06,16205.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-05-19,24124.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-06-09,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-06-20,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-06-09,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-06-07,10306.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-06-25,10169.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-06-20,18561.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-07-14,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-07-21,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-07-22,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-07-17,11190.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-07-19,12767.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-07-25,26790.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-08-20,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-08-17,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-08-16,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-08-12,11740.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-08-25,12413.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-08-10,28582.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-09-12,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-09-19,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-09-08,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-09-19,7963.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-09-25,13660.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-09-07,36734.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-10-16,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-10-13,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-10-23,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-10-16,8768.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-10-19,13238.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-10-25,28778.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-11-13,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-11-18,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-11-24,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-11-19,8512.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-11-16,9080.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-11-21,27586.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2023-12-26,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2023-12-06,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2023-12-23,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-12-25,11522.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2023-12-23,13727.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2023-12-22,25396.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-01-25,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-01-22,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-01-14,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-01-15,10768.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-01-12,13563.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-01-08,22631.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-02-21,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-02-17,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-02-13,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-02-27,11965.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-02-26,12396.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-02-23,29245.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-03-09,20000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-03-11,15000.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-03-05,18000.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-03-24,10884.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-03-23,9203.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-03-25,37094.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-04-04,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-04-05,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-04-13,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-04-11,10401.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-04-22,16864.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-04-10,37598.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-05-03,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-05-18,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-05-16,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-05-18,11575.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-05-19,12930.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-05-24,34947.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-06-08,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-06-08,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-06-16,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-06-25,11236.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-06-10,10960.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-06-19,23374.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-07-24,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-07-13,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-07-21,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-07-18,10431.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-07-22,14441.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-07-07,36315.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-08-17,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-08-15,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-08-22,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-08-17,9882.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-08-18,11688.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-08-17,26649.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-09-04,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-09-23,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-09-10,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-09-12,8659.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-09-14,10547.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-09-11,30136.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-10-19,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-10-21,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-10-07,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-10-19,8587.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-10-24,9795.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-10-06,26494.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-11-05,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-11-08,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-11-25,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-11-23,7713.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-11-07,12694.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-11-16,23933.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2024-12-06,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2024-12-07,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2024-12-09,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2024-12-20,8342.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2024-12-10,11260.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2024-12-06,21952.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-01-10,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-01-10,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-01-13,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-01-17,9888.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-01-17,13761.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-01-16,27285.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-02-18,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-02-05,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-02-17,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-02-09,10587.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-02-10,14661.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-02-08,19845.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-03-04,21000.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-03-12,15750.00,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-03-25,18900.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-03-26,8979.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-03-21,17775.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-03-13,35684.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-04-04,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-04-11,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-04-21,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-04-11,7005.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-04-14,15268.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-04-21,31807.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-05-13,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-05-04,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-05-08,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-05-18,11669.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-05-16,14432.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-05-18,19509.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-06-18,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-06-17,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-06-10,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-06-07,8161.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-06-09,16610.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-06-20,22918.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-07-20,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-07-08,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-07-16,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-07-11,11715.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-07-10,14860.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-07-19,22806.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-08-03,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-08-13,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-08-13,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-08-10,9034.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-08-18,15937.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-08-15,34087.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-09-26,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-09-23,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-09-07,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-09-25,9418.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-09-16,9933.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-09-06,29779.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-10-17,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-10-24,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-10-08,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-10-06,8837.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-10-08,14208.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-10-07,37520.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-11-04,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-11-21,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-11-11,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-11-07,11096.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-11-13,10797.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-11-11,33333.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2025-12-22,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2025-12-24,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2025-12-24,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2025-12-14,8703.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2025-12-27,9078.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2025-12-12,18979.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-01-25,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-01-04,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-01-22,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-01-06,8328.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-01-12,12933.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-01-24,19349.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-02-10,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-02-18,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-02-14,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-02-12,11465.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-02-09,14813.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-02-12,31588.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-03-11,22050.00,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-03-11,16537.50,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-03-12,19845.00,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-03-17,9854.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-03-07,11254.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-03-19,26318.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-04-08,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-04-14,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-04-14,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-04-17,11515.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-04-07,16142.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-04-19,36797.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-05-24,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-05-16,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-05-21,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-05-21,9953.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-05-09,16106.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-05-18,21989.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-06-12,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-06-05,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-06-22,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-06-12,11197.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-06-10,15845.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-06-22,21181.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-07-11,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-07-15,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-07-15,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-07-23,11811.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-07-10,11120.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-07-19,31957.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-08-07,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-08-22,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-08-11,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-08-23,9396.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-08-26,17313.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-08-20,29911.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-09-17,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-09-14,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-09-06,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-09-23,10019.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-09-11,14690.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-09-18,20145.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-10-15,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-10-13,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-10-22,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-10-19,10318.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-10-15,13840.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-10-13,19795.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-11-04,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-11-16,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-11-09,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-11-10,7307.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-11-10,13867.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-11-09,28448.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MANAGER_SALARY,2026-12-11,23152.50,bank_transfer,,"Manager salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CLEANING,2026-12-14,17364.38,bank_transfer,,"Housekeeping and cleaning salary - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+SECURITY,2026-12-21,20837.25,bank_transfer,,"Security guard payment - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2026-12-16,7993.00,bank_transfer,,"Internet charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+WATER,2026-12-16,14031.00,upi,,"Water charges - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+ELECTRICITY,2026-12-12,20859.00,bank_transfer,,"Common electricity - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-07-15,300000.00,bank_transfer,,"CCTV installation for 30 cameras - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+MISC,2023-08-05,90000.00,bank_transfer,,"Purchase of two desktop computers - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+LIFT_AMC,2024-01-15,120000.00,bank_transfer,,"Annual lift AMC - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+LIFT_AMC,2025-01-15,120000.00,bank_transfer,,"Annual lift AMC - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+LIFT_AMC,2026-01-15,120000.00,bank_transfer,,"Annual lift AMC - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CCTV_AMC,2023-10-15,85000.00,bank_transfer,,"Annual CCTV AMC after installation - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CCTV_AMC,2024-10-15,85000.00,bank_transfer,,"Annual CCTV AMC after installation - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CCTV_AMC,2025-10-15,85000.00,bank_transfer,,"Annual CCTV AMC after installation - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+CCTV_AMC,2026-10-15,85000.00,bank_transfer,,"Annual CCTV AMC after installation - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2023-04-04,11432.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2025-06-10,20190.00,cash,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2024-02-07,7613.00,upi,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-05-11,11798.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2026-10-18,4248.00,cash,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2025-10-04,9586.00,cheque,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2026-04-25,20633.00,cash,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2023-12-06,11684.00,cash,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2024-12-22,18498.00,cheque,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2025-04-12,18302.00,cheque,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-12-23,19494.00,cheque,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-02-19,6242.00,bank_transfer,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2025-03-03,6893.00,cheque,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2026-09-25,18401.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2025-10-22,12853.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2026-11-14,19072.00,upi,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2024-01-20,18623.00,cash,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2025-09-27,9130.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2025-03-09,20725.00,cheque,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2023-07-23,19114.00,cash,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2026-08-20,7131.00,upi,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2023-08-18,8877.00,bank_transfer,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2026-11-25,21087.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2026-02-12,14592.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2026-04-12,6019.00,upi,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2023-07-06,7224.00,cheque,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-06-06,3269.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2025-02-09,4943.00,cash,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2023-04-05,16548.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2026-11-11,21789.00,cash,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2023-11-26,9232.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-04-23,8678.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2026-04-23,5697.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-01-07,2536.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2025-09-19,18755.00,cash,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2024-04-16,9232.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2023-04-19,16870.00,upi,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2023-09-21,6671.00,bank_transfer,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+REPAIRS,2025-07-16,17786.00,bank_transfer,,"Repairs and maintenance work - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2024-09-26,5163.00,cheque,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2026-08-17,14929.00,bank_transfer,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com
+STATIONERY,2023-04-13,10603.00,bank_transfer,,"Office stationery purchase - SIMULATED DATA – CREATED FOR ACADEMIC ANALYSIS",sakpalabhijit@amityonline.com

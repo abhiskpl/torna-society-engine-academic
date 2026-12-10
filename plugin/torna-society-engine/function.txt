@@ -1,0 +1,97 @@
+add_filter( 'login_redirect', 'torna_custom_login_redirect', 10, 3 );
+
+function torna_custom_login_redirect( $redirect_to, $requested_redirect_to, $user ) {
+
+    if ( ! $user || is_wp_error( $user ) ) {
+        return $redirect_to;
+    }
+
+    // Always send Torna roles to Torna dashboard
+    $torna_roles = [
+        'torna_owner',
+        'torna_manager',
+        'torna_committee',
+        'torna_core',
+        'administrator'
+    ];
+
+    if ( array_intersect( $torna_roles, (array) $user->roles ) ) {
+        return admin_url( 'admin.php?page=torna-dashboard' );
+    }
+
+    // Default fallback
+    return $redirect_to;
+}
+
+add_action( 'admin_init', 'torna_block_default_dashboard' );
+
+function torna_block_default_dashboard() {
+
+    if ( ! is_admin() ) {
+        return;
+    }
+
+    if ( defined( 'DOING_AJAX' ) && DOING_AJAX ) {
+        return;
+    }
+
+    global $pagenow;
+
+    if ( $pagenow === 'index.php' ) {
+
+        if ( current_user_can( 'torna_view_own_data' ) ||
+             current_user_can( 'torna_view_all_data' ) ) {
+
+            wp_redirect( admin_url( 'admin.php?page=torna-dashboard' ) );
+            exit;
+        }
+    }
+}
+
+add_action( 'admin_menu', 'torna_cleanup_admin_menu', 999 );
+
+function torna_cleanup_admin_menu() {
+
+    if ( current_user_can( 'administrator' ) ) {
+        return; // Do not affect admin
+    }
+
+    // Remove default WordPress menus
+    remove_menu_page( 'index.php' );                 // Dashboard
+    remove_menu_page( 'edit.php' );                  // Posts
+    remove_menu_page( 'upload.php' );                // Media
+    remove_menu_page( 'edit.php?post_type=page' );  // Pages
+    remove_menu_page( 'edit-comments.php' );         // Comments
+    remove_menu_page( 'themes.php' );                // Appearance
+    remove_menu_page( 'plugins.php' );               // Plugins
+    remove_menu_page( 'users.php' );                 // Users
+    remove_menu_page( 'tools.php' );                 // Tools
+    remove_menu_page( 'options-general.php' );      // Settings
+}
+
+add_action( 'admin_bar_menu', 'torna_cleanup_admin_bar', 999 );
+
+function torna_cleanup_admin_bar( $wp_admin_bar ) {
+
+    if ( current_user_can( 'administrator' ) ) {
+        return;
+    }
+
+    $wp_admin_bar->remove_node( 'wp-logo' );
+    $wp_admin_bar->remove_node( 'about' );
+    $wp_admin_bar->remove_node( 'wporg' );
+    $wp_admin_bar->remove_node( 'documentation' );
+    $wp_admin_bar->remove_node( 'support-forums' );
+    $wp_admin_bar->remove_node( 'feedback' );
+    $wp_admin_bar->remove_node( 'updates' );
+    $wp_admin_bar->remove_node( 'comments' );
+    $wp_admin_bar->remove_node( 'new-content' );
+}
+
+add_filter( 'logout_redirect', 'torna_custom_logout_redirect', 10, 3 );
+
+function torna_custom_logout_redirect( $redirect_to, $requested_redirect_to, $user ) {
+
+    // Always send users to home page after logout
+    return home_url( '/' );
+}

@@ -1,0 +1,1788 @@
+    /* ==================================================
+      TORNA DESIGN SYSTEM
+    ================================================== */
+    
+    :root {
+    
+        /* Base Background */
+        --torna-bg-main: linear-gradient(180deg, #eef2ff 0%, #f1f5f9 100%);
+    
+        /* Surface Layers */
+        --torna-surface-base: #f8fafc;
+        --torna-surface-elevated: #ffffff;
+        --torna-surface-tinted: #f1f5ff;
+    
+        /* Borders */
+        --torna-border-soft: #e2e8f0;
+    
+        /* Text */
+        --torna-text-strong: #0f172a;
+        --torna-text: #334155;
+        --torna-muted: #64748b;
+    
+        /* Accent */
+        --torna-primary: #2563eb;
+        --torna-primary-dark: #1d4ed8;
+        --torna-success: #16a34a;
+        --torna-danger: #dc2626;
+    
+        --torna-radius: 1rem;
+        --torna-shadow-soft: 0 0.35rem 0.9rem rgba(0,0,0,0.06);
+    }
+
+    
+    /* ==================================================
+      APP SHELL
+    ================================================== */
+    
+    /* ==================================================
+       FIX WP ADMIN SHIFT – CENTER CONTENT PROPERLY
+    ================================================== */
+    /* ==================================================
+       CONTAIN APP SHELL PROPERLY
+    ================================================== */
+    
+    .wrap {
+        max-width: 100%;
+    }
+    
+    .torna-app-shell {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        margin-left: 0;
+    }
+    
+    /* Remove inherited horizontal overflow */
+    body.wp-admin {
+        overflow-x: hidden;
+    }
+    
+    #wpcontent {
+    padding-left: 0 !important;
+    }
+    
+    #wpbody-content {
+    padding-bottom: 15% !important;
+    }
+    /* ==================================================
+       APP SHELL – ROYAL TINT BACKGROUND
+    ================================================== */
+    
+    .torna-app-shell {
+        /* background-color: #fff8e6; soft warm ivory 
+        background-color: #fff3dc;  orange warmth */
+        background-color: #fffbeb; subtle golden 
+        /* background-color: #fff;  pure white */
+        border-radius: 1.25rem;
+        padding: 2rem 1.25rem 4rem 1.25rem;
+        margin-top: 1rem;
+        box-shadow: 0 0.5rem 1.5rem rgba(217, 119, 6, 0.08);
+    }
+
+    .wrap .torna-app-shell {
+        margin-left: 0;
+        margin-right: 0;
+    }
+    
+    @media (min-width: 64rem) {
+
+        .wrap .torna-app-shell {
+            max-width: 80rem;
+            margin: 0;
+        }
+    
+    }
+            
+    /* ==================================================
+      NAV TABS
+    ================================================== */
+    
+    .torna-app-shell .nav-tab-wrapper {
+        border-bottom: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.625rem;
+        margin-bottom: 1rem;
+    }
+    
+    .torna-app-shell .nav-tab {
+        background: var(--torna-white);
+        border: 1px solid var(--torna-border);
+        border-radius: var(--torna-radius);
+        padding: 0.5rem 0.875rem;
+        font-size: 0.8125rem;
+        color: var(--torna-text);
+    }
+    
+    .torna-app-shell .nav-tab.nav-tab-active {
+        background: var(--torna-primary);
+        color: #fff;
+        border-color: var(--torna-primary);
+    }
+    
+    @media (hover:hover) and (pointer:fine) {
+        .torna-app-shell .nav-tab:not(.nav-tab-active):hover {
+            background: var(--torna-bg-soft);
+        }
+    }
+
+ /* ==================================================
+      Global
+    ================================================== */    
+    @media print {
+        #adminmenumain,
+        #wpadminbar,
+        .torna-filter-card,
+        .torna-page-actions,
+        .nav-tab-wrapper {
+            display: none !important;
+        }
+    }
+    
+    .torna-btn-primary,
+    .torna-btn-danger,
+    .torna-btn-utility {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        white-space: nowrap;
+    }
+    
+    @media (max-width: 37.5rem) {
+
+        .torna-page-header {
+            margin-bottom: 1rem;
+        }
+    
+        .torna-myflat-tabs {
+            margin-bottom: 0.75rem;
+        }
+    
+        .torna-filter-card {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+    
+    }
+
+    
+    /* ==================================================
+      TABLE
+    ================================================== */
+    
+    .torna-app-shell table.widefat {
+        background: var(--torna-white);
+        border-radius: var(--torna-radius);
+        border: 1px solid var(--torna-border);
+        overflow: hidden;
+    }
+    
+    .torna-app-shell table.widefat th,
+    .torna-app-shell table.widefat td {
+        padding: 0.625rem;
+        border-bottom: 1px solid var(--torna-border);
+    }
+    
+    .torna-app-shell table.widefat thead th {
+        background: var(--torna-bg-soft);
+        font-weight: 600;
+    }
+    
+    /* ==================================================
+      BADGES
+    ================================================== */
+    
+    .torna-bill-status {
+        display: inline-block;
+        padding: 0.25rem 0.625rem;
+        border-radius: var(--torna-pill);
+        font-size: 0.75rem;
+        font-weight: 600;
+    }
+    
+    .torna-status-generated { background:#e5e7eb; color:#334155; }
+    .torna-status-published { background:#dbeafe; color:#1d4ed8; }
+    .torna-status-partially_paid { background:#fef3c7; color:#92400e; }
+    .torna-status-paid { background:#dcfce7; color:#166534; }
+    .torna-status-overdue { background:#fee2e2; color:#991b1b; }
+    .torna-status-waived,
+    .torna-status-adjusted { background:#ede9fe; color:#5b21b6; }
+    
+    /* ==================================================
+      FILTER SYSTEM
+    ================================================== */
+    
+    .torna-filter-card {
+        background: var(--torna-surface-tinted);
+        border-radius: 1rem;
+        padding: 1rem;
+        margin-bottom: 1.25rem;
+    }
+    
+    .torna-filter-grid {
+        display: grid;
+        gap: 0.875rem;
+        grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    }
+    
+    .torna-filter-grid label {
+        font-size: 0.75rem;
+        color: var(--torna-muted);
+        margin-bottom: 0.25rem;
+        display: block;
+    }
+    
+    .torna-filter-grid input,
+    .torna-filter-grid select {
+        width: 100%;
+        padding: 0.5rem 0.625rem;
+        border-radius: 0.5rem;
+        border: 1px solid #cbd5e1;
+    }
+    
+    /* ==================================================
+      FORM SYSTEM
+    ================================================== */
+    
+    .torna-form-card {
+        background: var(--torna-surface-elevated);
+        border-radius: var(--torna-radius);
+        padding: 1.25rem;
+        box-shadow: var(--torna-shadow-soft);
+        margin-bottom: 1.25rem;
+    }
+
+    .torna-analytics-card {
+        overflow: hidden;
+    }
+
+    .torna-history-card {
+        overflow: hidden;
+    }
+
+    .torna-kpi-matrix {
+        margin-top: 1rem;
+        padding: 1.25rem;
+        background: var(--torna-surface-elevated);
+        border: 1px solid var(--torna-border-soft);
+        border-top: 0.25rem solid #1e3a5f;
+        border-radius: var(--torna-radius);
+        box-shadow: var(--torna-shadow-soft);
+    }
+
+    .torna-kpi-matrix-heading {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .torna-kpi-matrix-heading h2 { margin: 0; color: #1e3a5f; font-size: 1.25rem; }
+    .torna-kpi-eyebrow { margin: 0 0 0.2rem; color: var(--torna-muted); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; }
+    .torna-kpi-context, .torna-kpi-footnote { margin: 0; color: var(--torna-muted); font-size: 0.8125rem; }
+    .torna-kpi-matrix-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; }
+    .torna-kpi-cell { min-width: 0; padding: 0.9rem; background: #f8fafc; border-left: 0.2rem solid #64748b; border-radius: 0.5rem; }
+    .torna-kpi-cell span { display: block; color: #53657a; font-size: 0.75rem; line-height: 1.3; }
+    .torna-kpi-cell strong { display: block; margin-top: 0.35rem; color: #1e293b; font-size: 1.05rem; line-height: 1.25; overflow-wrap: anywhere; }
+    .torna-kpi-demand { border-left-color: #1e3a5f; }
+    .torna-kpi-allocated, .torna-kpi-efficiency, .torna-kpi-paid { border-left-color: #147d86; }
+    .torna-kpi-outstanding, .torna-kpi-unpaid { border-left-color: #8b3a46; }
+    .torna-kpi-partial { border-left-color: #b7791f; }
+    .torna-kpi-net { border-left-color: #287d5a; }
+    .torna-kpi-footnote { margin-top: 0.9rem; }
+
+    .torna-expense-analysis-layout,
+    .torna-expense-donut-chart,
+    .torna-expense-breakdown {
+        box-sizing: border-box;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .torna-history-controls {
+        align-items: end;
+    }
+
+    .torna-history-controls select,
+    .torna-history-controls button {
+        font: inherit;
+        min-height: 2.5rem;
+    }
+
+    .torna-expense-analysis-layout {
+        display: grid;
+        grid-template-columns: minmax(16rem, 0.9fr) minmax(20rem, 1.1fr);
+        gap: 1.5rem;
+        align-items: center;
+    }
+
+    .torna-expense-donut-chart {
+        height: 22rem;
+        min-height: 0;
+    }
+
+    .torna-expense-breakdown ol {
+        margin: 0;
+        padding-left: 1.5rem;
+    }
+
+    .torna-expense-breakdown li {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.55rem 0;
+        border-bottom: 1px solid var(--torna-border-soft);
+    }
+
+    .torna-expense-breakdown li strong {
+        white-space: nowrap;
+        text-align: right;
+    }
+
+    .torna-expense-breakdown li span {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .torna-expense-breakdown li em {
+        color: var(--torna-muted);
+        font-style: normal;
+        font-weight: 400;
+    }
+
+    @media (max-width: 48rem) {
+        .torna-expense-analysis-layout {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media (max-width: 37.5rem) {
+        .torna-kpi-matrix { padding: 1rem; }
+        .torna-kpi-matrix-heading { display: block; }
+        .torna-kpi-context { margin-top: 0.4rem; }
+        .torna-kpi-matrix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+        .torna-kpi-cell { padding: 0.75rem; }
+        .torna-kpi-cell strong { font-size: 0.95rem; }
+
+        .torna-history-controls {
+            align-items: stretch;
+        }
+
+        .torna-history-controls select,
+        .torna-history-controls button {
+            width: 100%;
+        }
+
+        .torna-expense-donut-chart {
+            height: 16rem;
+            min-height: 0;
+        }
+
+        .torna-history-card {
+            padding: 1rem;
+        }
+
+        .torna-expense-analysis-layout {
+            gap: 1rem;
+        }
+
+        .torna-expense-breakdown {
+            font-size: 0.875rem;
+        }
+
+        .torna-expense-breakdown ol {
+            padding-left: 1.25rem;
+        }
+
+        .torna-expense-breakdown li {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 0.2rem;
+            padding: 0.65rem 0;
+        }
+
+        .torna-expense-breakdown li strong {
+            white-space: normal;
+            text-align: left;
+        }
+    }
+
+    .torna-history-chart,
+    .torna-category-pareto-chart,
+    .torna-behaviour-chart,
+    .torna-fy-chart {
+        min-height: 22rem;
+    }
+
+    @media (max-width: 37.5rem) {
+        .torna-history-chart,
+        .torna-category-pareto-chart,
+        .torna-behaviour-chart,
+        .torna-fy-chart {
+            min-height: 18rem;
+        }
+    }
+
+    .torna-analytics-chart-wrap {
+        position: relative;
+        width: 100%;
+        min-height: 22rem;
+    }
+
+    .torna-analytics-chart-wrap-category {
+        min-height: 26rem;
+    }
+
+    .torna-analytics-chart-wrap-ageing {
+        min-height: 15rem;
+    }
+
+    .torna-ownership-card {
+        overflow: hidden;
+    }
+
+    .torna-ownership-table-wrap {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 0.25rem;
+    }
+
+    .torna-ownership-table {
+        width: 100%;
+        min-width: 58rem;
+        border-collapse: collapse;
+        font-size: 0.8125rem;
+        table-layout: fixed;
+    }
+
+    .torna-ownership-table th,
+    .torna-ownership-table td {
+        padding: 0.7rem 0.85rem;
+        white-space: nowrap;
+        border-bottom: 1px solid var(--torna-border-soft);
+        vertical-align: middle;
+        text-align: right;
+    }
+
+    .torna-ownership-table th:first-child,
+    .torna-ownership-table td:first-child {
+        width: 18%;
+        text-align: left;
+    }
+
+    .torna-ownership-table th:nth-child(2),
+    .torna-ownership-table td:nth-child(2) {
+        width: 12%;
+    }
+
+    .torna-ownership-table th:nth-child(n+3),
+    .torna-ownership-table td:nth-child(n+3) {
+        width: 17.5%;
+    }
+
+    .torna-ownership-table th {
+        color: var(--torna-text-strong);
+        font-weight: 700;
+        background: var(--torna-surface-tinted);
+    }
+
+    @media (max-width: 37.5rem) {
+        .torna-analytics-chart-wrap-trend {
+            min-height: 18rem;
+        }
+
+        .torna-analytics-chart-wrap-category {
+            min-height: 24rem;
+        }
+
+        .torna-analytics-chart-wrap-ageing {
+            min-height: 13rem;
+        }
+    }
+    
+    .torna-form-card-centered {
+        max-width: 28rem;
+        margin: 1.5rem auto 0;
+    }
+    
+    .torna-field {
+        margin-bottom: 0.875rem;
+    }
+    
+    .torna-field label {
+        font-size: 0.75rem;
+        color: var(--torna-muted);
+        display: block;
+        margin-bottom: 0.25rem;
+    }
+    
+    .torna-field input,
+    .torna-field select,
+    .torna-field textarea {
+        width: 100%;
+        padding: 0.5rem 0.625rem;
+        border-radius: 0.625rem;
+        border: 1px solid #cbd5e1;
+    }
+    
+    /* ==================================================
+      BUTTON SYSTEM
+    ================================================== */
+    
+    .torna-btn-primary {
+        background: var(--torna-primary);
+        color: #fff;
+        border: none;
+        border-radius: 0.625rem;
+        padding: 0.6rem 1.2rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.15s ease;
+    }
+    
+    .torna-btn-danger {
+        background: var(--torna-danger);
+        color: #fff;
+        border: none;
+        border-radius: 0.625rem;
+        padding: 0.6rem 1.2rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+    
+    .torna-btn-utility {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.45rem 0.85rem;
+        border-radius: 0.6rem;
+        border: 1px solid var(--torna-border);
+        background: #ffffff;
+        color: var(--torna-text);
+        font-size: 0.85rem;
+        font-weight: 500;
+        text-decoration: none;
+    }
+    
+    @media (hover:hover) and (pointer:fine) {
+        .torna-btn-primary:hover { background:#1d4ed8; }
+        .torna-btn-danger:hover { background:#b91c1c; }
+        .torna-btn-utility:hover {
+            background: var(--torna-bg-soft);
+        }
+    }
+    
+    /* ==================================================
+      MOBILE TABLE CARD MODE
+    ================================================== */
+    
+    @media (max-width: 600px) {
+    
+        .torna-app-shell table.widefat thead {
+            display: none;
+        }
+    
+        .torna-app-shell table.widefat tr {
+            display: block;
+            margin-bottom: 0.875rem;
+            padding: 0.75rem;
+            background: var(--torna-white);
+            border-radius: var(--torna-radius);
+            border: none;
+        }
+    
+        .torna-app-shell table.widefat td {
+            display: block;
+            border: none;
+            padding: 0.375rem 0;
+            font-size: 0.8125rem;
+        }
+    
+        .torna-app-shell table.widefat td::before {
+            content: attr(data-label);
+            font-weight: 600;
+            color: var(--torna-muted);
+            display: block;
+            margin-bottom: 0.125rem;
+        }
+    }
+    
+    /* =========================================
+       PAYMENT CARD – ROYAL WALL PAINT STYLE
+    ========================================= */
+    
+    @media (max-width: 37.5rem) {
+    
+        .torna-app-shell table.widefat tr {
+            display: block;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            border-radius: 1rem;
+            border: none;
+            box-shadow: 0 0.4rem 1rem rgba(0,0,0,0.06);
+    
+            /* Royal subtle paint background */
+            background: linear-gradient(
+                135deg,
+                #fdf2f8 0%,      /* soft pink */
+                #fff7ed 40%,     /* warm peach */
+                #f0fdf4 100%     /* light mint */
+            );
+        }
+    
+        .torna-app-shell table.widefat td {
+            display: block;
+            border: none;
+            padding: 0.5rem 0;
+            font-size: 0.85rem;
+        }
+    
+        .torna-app-shell table.widefat td::before {
+            font-weight: 700;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.03em;
+            margin-bottom: 0.25rem;
+            color: #475569;
+        }
+    }
+
+    /* ==================================================
+      MOBILE BOTTOM NAV
+    ================================================== */
+    
+    .torna-bottom-nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(
+            to top,
+            rgba(37, 99, 235, 0.05),
+            rgba(37, 99, 235, 0.03)
+        );
+        backdrop-filter: blur(6px);
+        border-top: 1px solid rgba(37, 99, 235, 0.12);
+        display: flex;
+        justify-content: space-around;
+        padding: 0.5rem;
+        z-index: 999;
+    }
+    
+    .torna-bottom-item {
+        flex: 1;
+        text-align: center;
+        font-size: 0.6875rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.25rem;
+        text-decoration: none;
+    }
+    
+    .torna-bottom-icon {
+        width: 2.375rem;
+        height: 2.375rem;
+        border-radius: 0.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .torna-bottom-active {
+        font-weight: 600;
+    }
+    
+    @media (min-width: 769px) {
+        .torna-bottom-nav { display:none; }
+    }
+    
+    @media (max-width: 768px) {
+        .torna-app-shell { padding-bottom: 5rem; }
+    }
+    
+    /* ==================================================
+       PAGE HEADER SYSTEM
+    ================================================== */
+    
+    .torna-page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+        flex-wrap: wrap;
+    }
+    
+    .torna-page-title h1 {
+        margin: 0;
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--torna-text);
+    }
+    
+    .torna-page-sub {
+        margin: 0.35rem 0 0;
+        font-size: 0.9rem;
+        color: var(--torna-muted);
+    }
+    
+    .torna-page-actions {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+    }
+    
+    /* ==================================================
+       PAYMENT CARD ENHANCEMENT
+    ================================================== */
+    
+    .torna-payment-card-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .torna-payment-meta {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #FFFF00;
+    }
+    
+    .torna-payment-amount {
+        font-size: 1.7rem;
+        font-weight: 700;
+        color: #87CEFA;
+    }
+    
+    .torna-row-actions {
+        display: flex;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+    }
+    
+    .torna-link-primary {
+        color: var(--torna-primary);
+        font-weight: 600;
+        text-decoration: none;
+    }
+    
+    .torna-link-danger {
+        color: var(--torna-danger);
+        font-weight: 600;
+        text-decoration: none;
+    }
+    
+    /* ==================================================
+       RESPONSIVE BREAKPOINTS
+    ================================================== */
+    
+    /* <480px */
+    @media (max-width: 30rem) {
+        .torna-page-header {
+            flex-direction: column;
+            gap: 1rem;
+        }
+    
+        .torna-page-actions {
+            width: 100%;
+        }
+    
+        .torna-page-actions a {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    
+    /* 480–600px */
+    @media (min-width: 30rem) and (max-width: 37.5rem) {
+        .torna-page-header {
+            flex-direction: column;
+        }
+    }
+    
+    /* 600–768px */
+    @media (min-width: 37.5rem) and (max-width: 48rem) {
+        .torna-payment-amount {
+            font-size: 1.5rem;
+        }
+    }
+    
+    /* 768–1024px */
+    @media (min-width: 48rem) and (max-width: 64rem) {
+        .torna-payment-amount {
+            font-size: 1.6rem;
+        }
+    }
+    
+    /* 1024–1280px */
+    @media (min-width: 64rem) and (max-width: 80rem) {
+        .torna-app-shell {
+            padding: 1.5rem;
+        }
+    }
+    
+    /* >1280px */
+    @media (min-width: 80rem) {
+        .torna-app-shell {
+            padding: 2rem;
+        }
+    }
+    
+    /* ==================================================
+       PAYMENT CARD STRUCTURE
+    ================================================== */
+    
+    .torna-payment-card {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    
+        background: var(--torna-surface-elevated);
+        border-radius: 1rem;
+        padding: 1.25rem;
+        box-shadow: var(--torna-shadow-soft);
+    }
+    
+    .torna-payment-title {
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: #fff;
+    }
+    
+    .torna-payment-actions {
+        display: flex;
+        gap: 0.6rem;
+        flex-wrap: wrap;
+        margin-top: 0.5rem;
+    }
+    
+    /* Small Button Variant */
+    .torna-btn-small {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+        border-radius: 0.5rem;
+    }
+    
+    /* Make destructive visually separated */
+    .torna-btn-danger {
+        background: var(--torna-danger);
+        color: #fff;
+    }
+    
+    /* Mobile full-width actions */
+    @media (max-width: 37.5rem) {
+
+        .torna-payment-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+    
+        .torna-payment-actions a,
+        .torna-payment-actions button {
+            display: block;
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+        }
+    
+    }
+
+    
+    /* Elevated dark variant (for receipt / highlight view) */
+    .torna-payment-card--royal {
+        background: linear-gradient(135deg, #1e293b, #0f172a);
+        color: #ffffff;
+    }
+    
+    
+    @media (max-width: 37.5rem) {
+    .torna-payment-card {
+            padding: 1rem;
+            border-radius: 0.9rem;
+        }
+    }
+    
+    /* ==================================================
+       FILTER SYSTEM REFINEMENT
+    ================================================== */
+    
+    .torna-filter-form {
+        width: 100%;
+    }
+    
+    .torna-filter-field {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .torna-filter-actions {
+        display: flex;
+        align-items: flex-end;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+    }
+    
+    /* Improve tap targets */
+    .torna-filter-form input,
+    .torna-filter-form select {
+        min-height: 2.5rem;
+    }
+    
+    /* Mobile stacking */
+    @media (max-width: 37.5rem) {
+        .torna-filter-actions {
+            flex-direction: column;
+            align-items: stretch;
+        }
+    
+        .torna-filter-actions button,
+        .torna-filter-actions a {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    
+    /* Medium screens */
+    @media (min-width: 37.5rem) and (max-width: 48rem) {
+        .torna-filter-actions {
+            grid-column: span 2;
+        }
+    }
+    
+    /* ==================================================
+       TABLE REFINEMENT
+    ================================================== */
+    
+    @media (max-width: 37.5rem) {
+
+        .torna-app-shell .tablenav {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0.75rem;
+        }
+    
+        .torna-app-shell .tablenav-pages {
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+    
+        .torna-app-shell .tablenav-pages a,
+        .torna-app-shell .tablenav-pages span {
+            min-width: 2.4rem;
+            height: 2.4rem;
+            font-size: 0.85rem;
+        }
+    
+    }
+    
+    .torna-app-shell .tablenav .actions {
+        display: none; /* remove unused bulk actions area */
+    }
+    
+    .torna-app-shell .tablenav-pages {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .torna-app-shell .tablenav-pages a,
+    .torna-app-shell .tablenav-pages span {
+        min-width: 2.2rem;
+        height: 2.2rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0.6rem;
+        border: 1px solid var(--torna-border);
+        background: #fff;
+        font-size: 0.85rem;
+    }
+    
+    .torna-app-shell .tablenav-pages a:hover {
+        background: var(--torna-bg-soft);
+    }
+    
+    /* Current page */
+    .torna-app-shell .tablenav-pages .current {
+        background: var(--torna-primary);
+        color: #fff;
+        border-color: var(--torna-primary);
+    }
+    
+    /* Improve spacing inside table */
+    .torna-app-shell table.widefat td {
+        padding: 1rem 0.9rem;
+    }
+    
+    /* Remove checkbox column if present */
+    .torna-app-shell .check-column {
+        display: none;
+    }
+    
+    
+    
+    /* ==================================================
+       FORM GRID SYSTEM
+    ================================================== */
+    
+    .torna-form-grid {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    }
+    
+    .torna-field-full {
+        grid-column: 1 / -1;
+    }
+    
+    .torna-section-block {
+        margin-bottom: 1.5rem;
+    }
+    
+    .torna-section-title {
+        font-weight: 600;
+        font-size: 0.95rem;
+        margin-bottom: 0.75rem;
+        color: var(--torna-text);
+    }
+    
+    .torna-section-muted .torna-section-title {
+        color: var(--torna-muted);
+    }
+    
+    /* Larger CTA */
+    .torna-btn-large {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.95rem;
+    }
+    
+    /* Improve action spacing */
+    .torna-form-actions {
+        margin-top: 1.5rem;
+        display: flex;
+        justify-content: flex-end;
+    }
+    
+    /* Mobile CTA full width */
+    @media (max-width: 37.5rem) {
+        .torna-form-actions {
+            justify-content: stretch;
+        }
+    
+        .torna-form-actions button {
+            width: 100%;
+        }
+    }
+ 
+    /* ==================================================
+       Payments - Flat Ledger
+    ================================================== */   
+    
+    /* ==================================================
+       METRIC SYSTEM
+    ================================================== */
+    
+    .torna-metric-grid {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+        margin: 1.5rem 0;
+    }
+    
+    .torna-metric-card {
+        background: var(--torna-surface-elevated);
+        border-radius: 1rem;
+        padding: 1.25rem;
+        box-shadow: var(--torna-shadow-soft);
+    }
+    
+    .torna-metric-label {
+        font-size: 0.8rem;
+        color: var(--torna-muted);
+        margin-bottom: 0.5rem;
+    }
+    
+    .torna-metric-value {
+        font-size: 1.4rem;
+        font-weight: 700;
+    }
+    
+    .torna-metric-highlight {
+        background: linear-gradient(135deg, #e0f2fe, #dbeafe);
+    }
+    
+    .torna-metric-success {
+        background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+    }
+    
+    /* Advance actions */
+    .torna-advance-actions {
+        margin: 1rem 0 1.5rem;
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    /* Mobile stack */
+    @media (max-width: 37.5rem) {
+        .torna-advance-actions {
+            flex-direction: column;
+        }
+    
+        .torna-advance-actions a {
+            width: 100%;
+            text-align: center;
+        }
+    }
+    
+    /* ==================================================
+       Payments - Refund Advance
+    ================================================== */       
+    /* ==================================================
+       EMPTY STATE
+    ================================================== */
+    
+    .torna-empty-state {
+        background: var(--torna-white);
+        border: 1px solid var(--torna-border);
+        border-radius: 1rem;
+        padding: 2rem;
+        text-align: center;
+        box-shadow: var(--torna-shadow);
+    }
+    
+    .torna-empty-title {
+        font-weight: 600;
+        font-size: 1rem;
+        margin-bottom: 0.5rem;
+    }
+    
+    .torna-empty-sub {
+        font-size: 0.85rem;
+        color: var(--torna-muted);
+    }
+    
+    /* Danger emphasis */
+    .torna-danger-zone {
+        margin-top: 1.5rem;
+        justify-content: flex-end;
+    }
+    
+    /* Mobile danger full width */
+    @media (max-width: 37.5rem) {
+        .torna-danger-zone {
+            justify-content: stretch;
+        }
+    
+        .torna-danger-zone button {
+            width: 100%;
+        }
+    }
+    
+    /* ==================================================
+       ADJUSTMENT Advance - INPUT STYLING
+    ================================================== */
+    
+    .torna-adjust-input {
+        width: 100%;
+        min-height: 2.5rem;
+        border-radius: 0.6rem;
+        border: 1px solid var(--torna-border);
+        padding: 0.4rem 0.6rem;
+    }
+    
+    /* Table wrapper spacing */
+    .torna-adjust-table-wrapper {
+        overflow-x: auto;
+        margin-top: 1rem;
+    }
+    
+    /* Mobile improvement */
+    @media (max-width: 37.5rem) {
+    
+        .torna-adjust-table-wrapper table thead {
+            display: none;
+        }
+    
+        .torna-adjust-table-wrapper table tr {
+            display: block;
+            margin-bottom: 1rem;
+            padding: 0.75rem;
+            border-radius: 0.8rem;
+            border: 1px solid var(--torna-border);
+            background: var(--torna-white);
+        }
+    
+        .torna-adjust-table-wrapper table td {
+            display: block;
+            border: none;
+            padding: 0.4rem 0;
+        }
+    
+        .torna-adjust-table-wrapper table td::before {
+            content: attr(data-label);
+            font-weight: 600;
+            display: block;
+            margin-bottom: 0.2rem;
+            color: var(--torna-muted);
+        }
+    }
+    
+    /* ==================================================
+       Payment Preview - ALLOCATION TABLE WRAPPER
+    ================================================== */
+    
+    .torna-allocation-table-wrapper {
+        margin-top: 1rem;
+        overflow-x: auto;
+    }
+    
+    /* Advance highlight row */
+    .torna-advance-row {
+        background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+    }
+    
+    /* Confirm section spacing */
+    .torna-confirm-form {
+        margin-top: 1.5rem;
+    }
+    
+    .torna-confirm-actions {
+        display: flex;
+        justify-content: flex-end;
+    }
+    
+    @media (max-width: 37.5rem) {
+        .torna-confirm-actions {
+            justify-content: stretch;
+        }
+    
+        .torna-confirm-actions button {
+            width: 100%;
+        }
+    }
+    
+    .torna-success-card {
+        background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+        border-radius: 1rem;
+        padding: 1.25rem 1.5rem;
+        margin-bottom: 1.5rem;
+        border: 1px solid #86efac;
+    }
+    
+    .torna-success-title {
+        font-weight: 700;
+        font-size: 1rem;
+        color: #166534;
+        margin-bottom: 0.4rem;
+    }
+    
+    .torna-success-sub {
+        font-size: 0.85rem;
+        color: #14532d;
+    }
+    
+    .torna-error-card {
+        background: linear-gradient(135deg, #fee2e2, #fecaca);
+        border-radius: 1rem;
+        padding: 1.25rem 1.5rem;
+        margin-bottom: 1.5rem;
+        border: 1px solid #fca5a5;
+    }
+    
+    .torna-error-title {
+        font-weight: 700;
+        font-size: 1rem;
+        color: #7f1d1d;
+        margin-bottom: 0.4rem;
+    }
+    
+    .torna-error-sub {
+        font-size: 0.85rem;
+        color: #7f1d1d;
+    }
+
+    /* ==================================================
+       Expenses
+    ================================================== */    
+    .torna-filter-active {
+    background: linear-gradient(135deg, #e0f2fe, #dbeafe);
+    border: 1px solid #bfdbfe;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    }
+    
+    .torna-expense-amount {
+        font-weight: 700;
+        color: #b91c1c;
+    }
+    
+    /* Expense amount input emphasis */
+    .torna-expense-input {
+        font-weight: 600;
+        color: #b91c1c;
+    }
+
+    /* ==================================================
+       Setup - Owners
+    ================================================== */      
+    /* Floor Grid */
+    .torna-floor-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+        gap: 1rem;
+        margin-top: 1rem;
+    }
+    
+    .torna-floor-card {
+        background: var(--torna-white);
+        border: 1px solid var(--torna-border);
+        border-radius: 0.8rem;
+        padding: 1rem;
+    }
+    
+    .torna-floor-title {
+        font-weight: 600;
+        margin-bottom: 0.6rem;
+    }
+    
+    .torna-flat-option {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.6rem;
+        margin-bottom: 0.6rem;
+        font-size: 0.85rem;
+    }
+    
+    .torna-flat-option small {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--torna-muted);
+    }
+    
+    .torna-flat-refugee {
+        opacity: 0.5;
+    }
+    
+    .torna-warning-box {
+        background: #fff7ed;
+        border: 1px solid #fed7aa;
+        border-radius: 0.8rem;
+        padding: 1rem;
+        margin-top: 1.5rem;
+        font-size: 0.85rem;
+    }
+    
+    .torna-info-card {
+        padding: 1rem;
+        border-radius: 1rem;
+        margin-bottom: 1.5rem;
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    
+    .torna-info-warn {
+        background: #fff7ed;
+        border: 1px solid #fed7aa;
+        color: #9a3412;
+    }
+    
+    .torna-rate-input {
+    max-width: 120px;
+    font-weight: 600;
+}
+
+.torna-rate-actions {
+    margin-top: 0.4rem;
+    font-size: 0.75rem;
+}
+
+.torna-rate-actions a {
+    color: var(--torna-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.widefat tbody tr:hover {
+    background: #f8fafc;
+}
+
+.torna-group-row td {
+    background: #f1f5f9;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #475569;
+}
+
+
+    
+    @media (max-width: 37.5rem) {
+        .torna-floor-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+    
+    /* ================================
+   SETUP TABS
+================================ */
+
+    .torna-setup-tabs {
+        margin-bottom: 1.5rem;
+    }
+    
+    .torna-setup-group-label {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--torna-muted);
+        margin-bottom: 0.5rem;
+        margin-top: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+    }
+    
+    /* =================================
+       SCROLLABLE TAB ROW (GLOBAL FIX)
+    ================================= */
+    
+    .torna-myflat-tab-scroll {
+        display: flex;
+        gap: 0.6rem;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding-bottom: 0.25rem;
+        -webkit-overflow-scrolling: touch;
+        scroll-behavior: smooth;
+        white-space: nowrap;
+    }
+    
+    /* Hide scrollbar but keep scroll */
+    .torna-myflat-tab-scroll::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .torna-myflat-tab-scroll {
+        scrollbar-width: none;
+    }
+    
+    /* Prevent tabs from shrinking */
+    .torna-myflat-tab-scroll .torna-myflat-tab {
+        flex: 0 0 auto;
+    }
+    
+    /* =================================
+   SETUP TABS – HORIZONTAL ONLY
+================================= */
+
+.torna-setup-tabs {
+    margin-bottom: 1.25rem;
+}
+
+.torna-setup-tab-scroll {
+    display: flex;
+    gap: 0.6rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-bottom: 0.3rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.torna-setup-tab-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.torna-setup-tab {
+    flex: 0 0 auto;
+    padding: 0.6rem 1rem;
+    border-radius: 999px;
+    background: var(--torna-white);
+    border: 1px solid var(--torna-border);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--torna-text);
+    text-decoration: none;
+    transition: all 0.15s ease;
+}
+
+.torna-setup-tab-active {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #fff;
+    border-color: #1d4ed8;
+    box-shadow: 0 0.25rem 0.75rem rgba(37, 99, 235, 0.25);
+}
+
+@media (hover:hover) and (pointer:fine) {
+    .torna-setup-tab:hover:not(.torna-setup-tab-active) {
+        background: var(--torna-bg-soft);
+    }
+}
+
+    
+        
+    /* ==================================================
+       Setup - Manage Flats
+    ================================================== */      
+    /* Toggle Row */
+    .torna-toggle-row {
+        background: #FFFF00;
+        color: #FFFF00;
+        border: 1px solid var(--torna-border);
+        border-radius: 0.8rem;
+        padding: 0.9rem 1rem;
+        margin-top: 0.5rem;
+    }
+    
+    .torna-toggle-label {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        font-weight: 600;
+        font-size: 0.9rem;
+    }
+    
+    .torna-toggle-label input[type="checkbox"] {
+        width: 1.1rem;
+        height: 1.1rem;
+    }
+    
+    .torna-toggle-hint {
+        display: block;
+        font-size: 0.75rem;
+        color: var(--torna-muted);
+        margin-top: 0.3rem;
+    }
+    
+    /* =========================================
+       Torna Checkbox Styling (Clean + Compact)
+    ========================================= */
+    
+    .torna-app-shell input[type="checkbox"] {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 18px;
+        height: 18px;
+        border: 2px solid var(--torna-border-soft);
+        border-radius: 4px;
+        background: #ffffff;
+        cursor: pointer;
+        position: relative;
+        vertical-align: middle;
+        transition: all 0.2s ease;
+    }
+    
+    .torna-app-shell input[type="checkbox"]:checked {
+        background: var(--torna-primary);
+        border-color: var(--torna-primary);
+    }
+    
+    .torna-app-shell input[type="checkbox"]:checked::after {
+        content: "";
+        position: absolute;
+        left: 4px;
+        top: 1px;
+        width: 5px;
+        height: 9px;
+        border: solid #fff;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+    }
+    
+    .torna-app-shell input[type="checkbox"]:hover {
+        border-color: var(--torna-primary);
+    }
+
+    
+    /* ================================
+       MY FLAT TABS
+    ================================ */
+    
+    .torna-myflat-tabs {
+        margin: 0 0 1rem 0;
+    }
+    
+    .torna-myflat-tab-scroll {
+        display: flex;
+        gap: 0.6rem;
+        overflow-x: auto;
+        padding-bottom: 0.3rem;
+        scrollbar-width: none;
+    }
+    
+    .torna-myflat-tab-scroll::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .torna-myflat-tab {
+        flex: 0 0 auto;
+        padding: 0.6rem 1rem;
+        border-radius: var(--torna-pill);
+        background: var(--torna-white);
+        border: 1px solid var(--torna-border);
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--torna-text);
+        text-decoration: none;
+        transition: all 0.15s ease;
+    }
+    
+    .torna-myflat-tab-active {
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+        color: #fff;
+        border-color: #1d4ed8;
+        box-shadow: 0 0.25rem 0.75rem rgba(37, 99, 235, 0.25);
+    }
+    
+    @media (hover:hover) and (pointer:fine) {
+        .torna-myflat-tab:hover:not(.torna-myflat-tab-active) {
+            background: var(--torna-bg-soft);
+        }
+    }
+    
+    /* ================================
+       MY FLAT PAGE
+    ================================ */
+    
+    .torna-empty-state {
+        background: var(--torna-white);
+        border: 1px solid var(--torna-border);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        text-align: center;
+        box-shadow: var(--torna-shadow);
+    }
+    
+    .torna-empty-title {
+        font-weight: 700;
+        font-size: 1rem;
+        margin-bottom: 0.4rem;
+    }
+    
+    .torna-empty-sub {
+        font-size: 0.85rem;
+        color: var(--torna-muted);
+    }
+    
+    .torna-myflat-content {
+        margin-top: 1rem;
+    }
+    
+    /* ======================================
+       MY FLAT LAYOUT REFINEMENT
+    ====================================== */
+    
+    .torna-myflat-primary-grid {
+        display: grid;
+        gap: 0.75rem;
+        margin-top: 1rem;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .torna-myflat-secondary-grid {
+        margin-top: 1rem;
+    }
+    
+    /* Value emphasis (no color change) */
+    .torna-myflat-value {
+        font-size: 1.25rem;
+        font-weight: 600;
+    }
+    
+    /* Secondary cards layout */
+    @media (max-width: 37.5rem) {
+    
+        .torna-myflat-secondary-grid {
+            display: grid;
+            gap: 0.75rem;
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+
+    /* ==================================================
+       PAGINATION – CLEAN, FLAT, TRANSPARENT
+    ================================================== */
+    
+    /* Keep layout intact */
+    .torna-app-shell .tablenav {
+        margin: 1rem 0;
+    }
+    
+    /* Center pagination safely */
+    .torna-app-shell .tablenav-pages {
+        float: none !important;
+        text-align: center;
+        margin: 0.75rem 0 1.25rem;
+    }
+    
+    /* Remove WP default button background */
+    .torna-app-shell .pagination-links .button,
+    .torna-app-shell .pagination-links .tablenav-pages-navspan {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0.35rem 0.6rem !important;
+        min-width: auto !important;
+        height: auto !important;
+        border-radius: 0.6rem;
+        font-weight: 600;
+        color: var(--torna-primary);
+    }
+    
+    /* Hover state */
+    .torna-app-shell .pagination-links .button:hover {
+        background: rgba(0,0,0,0.05) !important;
+    }
+    
+    /* Current page input */
+    .torna-app-shell .current-page {
+        background: transparent;
+        border: 1px solid var(--torna-border);
+        border-radius: 0.5rem;
+        width: 2.4rem;
+        text-align: center;
+    }
+    
+    /* Remove item count on mobile */
+    @media (max-width: 37.5rem) {
+        .torna-app-shell .displaying-num {
+            display: none;
+        }
+    }
+    
+    /* ==================================================
+       PAGINATION CONTAINER RESET
+    ================================================== */
+    
+    .torna-app-shell .tablenav-pages span.pagination-links {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        gap: 0.4rem;
+        min-width: auto !important;
+        height: auto !important;
+        background: transparent !important;
+        border: none !important;
+        padding: 0 !important;
+    }
+
+    /* ==================================================
+       REMOVE TABLE FOOTER
+    ================================================== */
+    
+    .torna-app-shell table.widefat tfoot {
+        display: none;
+    }
+    
+   

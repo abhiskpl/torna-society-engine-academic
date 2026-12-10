@@ -1,0 +1,17 @@
+# Local WordPress and database runtime files
+wp-config.php
+*.log
+*.sql.gz
+*.bak
+*.tmp
+*.zip
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local test databases and generated exports
+local-test-env/
+database/*-local.sql

@@ -1,0 +1,304 @@
+/* ==================================================
+       AUTH APP SCREEN
+    ================================================== */
+    
+    .torna-auth-app * {
+        box-sizing: border-box;
+    }
+    
+    .torna-auth-app {
+        width: 100%;
+        max-width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 1rem 1.25rem;
+        background: linear-gradient(
+            180deg,
+            #eef2ff 0%,
+            #fef9c3 40%,
+            #f1f5f9 100%
+        );
+        position: relative;
+        overflow: hidden;
+    }
+    
+    /* Soft Glow Layer */
+    .torna-auth-app::before {
+        content: "";
+        position: absolute;
+        width: 30rem;
+        height: 30rem;
+        background: radial-gradient(circle, rgba(37,99,235,0.15), transparent 70%);
+        top: -10rem;
+        right: -10rem;
+        border-radius: 50%;
+        z-index: 0;
+    }
+    
+    .torna-auth-app .torna-auth-surface {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 28rem;
+        background: linear-gradient(
+            135deg,
+            #ffffff 0%,
+            #f8fafc 100%
+        );
+        backdrop-filter: blur(6px);
+        border-radius: 1.5rem;
+        padding: 2rem 1.75rem;
+        box-shadow:
+            0 1rem 2rem rgba(0,0,0,0.06),
+            0 0.5rem 1rem rgba(37,99,235,0.08);
+    }
+    
+    /* Accent Strip */
+    .torna-auth-app .torna-auth-surface::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 0.35rem;
+        border-radius: 1.5rem 1.5rem 0 0;
+        background: linear-gradient(
+            90deg,
+            #2563eb,
+            #1d4ed8
+        );
+    }
+    
+    .torna-auth-app .torna-auth-brand {
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    
+    .torna-auth-app .torna-auth-brand-title {
+        font-size: 1.65rem;
+        font-weight: 700;
+        color: var(--torna-text-strong);
+        letter-spacing: -0.02em;
+    }
+    
+    .torna-auth-app .torna-auth-brand-sub {
+        font-size: 0.85rem;
+        color: var(--torna-muted);
+        margin-top: 0.4rem;
+    }
+    
+    .torna-auth-app .torna-auth-section {
+        margin-bottom: 1.75rem;
+    }
+    
+    .torna-auth-app .torna-auth-section-title {
+        font-size: 0.75rem;
+        font-weight: 600;
+        color: var(--torna-muted);
+        margin-bottom: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+    }
+    
+    .torna-auth-app .torna-auth-actions {
+        margin-top: 1.75rem;
+    }
+    
+    .torna-auth-app .torna-auth-actions .torna-btn-primary {
+        color: #fff;
+        width: 100%;
+        padding: 0.85rem 1.2rem;
+        font-size: 0.95rem;
+        border-radius: 1rem;
+        background: linear-gradient(135deg,#2563eb,#1d4ed8);
+        box-shadow:
+            0 0.6rem 1.2rem rgba(37,99,235,0.25);
+    }
+    
+    .torna-auth-app .torna-auth-actions .torna-btn-primary:hover {
+        transform: translateY(-1px);
+    }
+    
+    .torna-auth-alt {
+        margin-top: 1.25rem;
+        text-align: center;
+        font-size: 0.8rem;
+        color: var(--torna-muted);
+    }
+    
+    .torna-auth-app .torna-auth-alt a {
+        color: var(--torna-primary);
+        font-weight: 600;
+        text-decoration: none;
+    }
+    
+    @media (max-width: 37.5rem) {
+    
+        .torna-auth-app .torna-auth-surface {
+            padding: 1.75rem 1.25rem;
+            border-radius: 1.25rem;
+        }
+    
+    }
+    
+    /* ================================
+       AUTH INPUT ENHANCEMENT
+    ================================ */
+    
+    .torna-auth-app .torna-auth-surface .torna-field {
+        position: relative;
+    }
+    
+    .torna-auth-app .torna-auth-surface input {
+        background: #ffffff;
+        border: 1px solid #dbe3ef;
+        border-radius: 0.85rem;
+        padding: 0.75rem 0.9rem;
+        font-size: 0.9rem;
+        transition: all 0.18s ease;
+    }
+    
+    .torna-auth-app input:focus {
+        outline: none;
+        border-color: var(--torna-primary);
+        box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+    }
+    
+    .torna-auth-app .torna-auth-surface label {
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #64748b;
+        margin-bottom: 0.4rem;
+        display: block;
+    }
+    
+    @media (max-width: 480px) {
+        .torna-auth-app {
+            padding: 1.5rem 1rem;
+        }
+    
+        .torna-auth-app .torna-auth-surface {
+            padding: 1.75rem 1.25rem;
+        }
+    
+        .torna-auth-app .torna-auth-surface input {
+            font-size: 1rem; /* prevents iOS zoom */
+        }
+    }
+        
+    .torna-auth-app .torna-auth-divider {
+        text-align: center;
+        margin: 1.5rem 0 1rem;
+        position: relative;
+        font-size: 0.75rem;
+        color: #94a3b8;
+    }
+    
+    .torna-auth-app .torna-auth-divider::before,
+    .torna-auth-app .torna-auth-divider::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 35%;
+        height: 1px;
+        background: #e2e8f0;
+    }
+    
+    .torna-auth-divider::before { left: 0; }
+    .torna-auth-divider::after { right: 0; }
+    
+    /* Error Card */
+    .torna-error-card {
+        background: #fef2f2;
+        color: #991b1b;
+        padding: 0.85rem 1rem;
+        border-radius: 0.75rem;
+        font-size: 0.85rem;
+        margin-bottom: 1.25rem;
+        border-left: 4px solid #dc2626;
+    }
+    
+    /* Auth Row */
+    .torna-auth-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 0.75rem;
+        font-size: 0.8rem;
+    }
+    
+    /* Checkbox */
+    .torna-checkbox {
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        cursor: pointer;
+    }
+    
+    /* Forgot Link */
+    .torna-forgot-link {
+        color: var(--torna-primary);
+        text-decoration: none;
+        font-weight: 600;
+    }
+    
+    /* Improve Inputs */
+    .torna-field input {
+        width: 100%;
+        padding: 0.75rem 0.85rem;
+        border-radius: 0.75rem;
+        border: 1px solid #d1d5db;
+        font-size: 0.9rem;
+        margin-top: 0.35rem;
+        transition: all 0.2s ease;
+    }
+    
+    .torna-field input:focus {
+        border-color: var(--torna-primary);
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+    }
+    
+    /* Pending Card */
+    .torna-pending-card {
+        background: #f8fafc;
+        border-radius: 1.25rem;
+        padding: 1.75rem 1.5rem;
+        text-align: center;
+        border: 1px solid #e2e8f0;
+    }
+    
+    .torna-pending-icon {
+        font-size: 2rem;
+        margin-bottom: 0.75rem;
+    }
+    
+    .torna-pending-title {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+    }
+    
+    .torna-pending-text {
+        font-size: 0.85rem;
+        color: var(--torna-muted);
+        margin-bottom: 1rem;
+    }
+    
+    .torna-pending-steps {
+        font-size: 0.8rem;
+        text-align: left;
+        margin: 0 auto 1rem auto;
+        max-width: 18rem;
+        color: #334155;
+    }
+    
+    .torna-pending-note {
+        font-size: 0.75rem;
+        color: #64748b;
+        font-style: italic;
+    }
+    

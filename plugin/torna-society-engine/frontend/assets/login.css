@@ -1,0 +1,54 @@
+.torna-login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f7f9fc;
+    padding: 24px;
+}
+
+.torna-login-card {
+    width: 100%;
+    max-width: 380px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.torna-login-title {
+    font-size: 26px;
+    margin-bottom: 6px;
+    color: #1c1e21;
+    text-align: center;
+}
+
+.torna-login-subtitle {
+    font-size: 14px;
+    color: #6b7280;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.torna-login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #e6eaf0;
+    font-size: 14px;
+}
+
+.torna-login-card input[type="submit"] {
+    background: #2f6fed;
+    color: #ffffff;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.torna-login-footer {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 13px;
+}
