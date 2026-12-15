@@ -25,11 +25,15 @@ This repository contains the supplied plugin source, a sanitized academic SQL ex
 
 ## Repository structure
 
-```text
-plugin/torna-society-engine/  Supplied working plugin source
-database/torna.sql            Sanitized academic SQL export
-data/                         Synthetic flats, owners, ownership, payments and expenses
-```
+- plugin/torna-society-engine/ — Core WordPress application.
+- database/torna.sql — Sanitized academic SQL export.
+- data/ — Five synthetic CSV datasets and their documentation.
+- sample-reports/ — Supplementary academic reports and a printable receipt.
+- demo-website/ — Optional demonstration child theme, guided evaluation plugin, MU protection and configuration example.
+
+## Optional demonstration website
+
+The demonstration website components provide a public homepage and guided access to the core application. They are optional for using the core plugin. Install the core application first, then follow the [demonstration website instructions](demo-website/README.md) for dependencies, configuration, HTTPS and recovery. The repository contains no hosting configuration or private website backup.
 
 ## Installation overview
 

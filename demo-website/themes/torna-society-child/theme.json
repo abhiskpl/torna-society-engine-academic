@@ -1,0 +1,91 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": {
+			"contentSize": "48rem",
+			"wideSize": "78rem"
+		},
+		"color": {
+			"defaultPalette": false,
+			"palette": [
+				{ "name": "Primary green", "slug": "primary-green", "color": "#00843D" },
+				{ "name": "Heading green", "slug": "heading-green", "color": "#064D2C" },
+				{ "name": "Fresh leaf", "slug": "fresh-leaf", "color": "#8BC34A" },
+				{ "name": "Gold accent", "slug": "gold-accent", "color": "#E5AD16" },
+				{ "name": "Ivory", "slug": "ivory", "color": "#FCFBF7" },
+				{ "name": "White", "slug": "white", "color": "#FFFFFF" },
+				{ "name": "Soft green", "slug": "soft-green", "color": "#EEF6E9" },
+				{ "name": "Body text", "slug": "body-text", "color": "#252A28" },
+				{ "name": "Border", "slug": "border", "color": "#E4E8E1" }
+			]
+		},
+		"typography": {
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"name": "EB Garamond",
+					"slug": "eb-garamond",
+					"fontFamily": "\"EB Garamond\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "EB Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "400 800",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/eb-garamond-latin.woff2" ]
+						}
+					]
+				},
+				{
+					"name": "IBM Plex Sans",
+					"slug": "ibm-plex-sans",
+					"fontFamily": "\"IBM Plex Sans\", Arial, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "IBM Plex Sans",
+							"fontStyle": "normal",
+							"fontWeight": "400 700",
+							"fontDisplay": "swap",
+							"src": [ "file:./assets/fonts/ibm-plex-sans-latin.woff2" ]
+						}
+					]
+				}
+			],
+			"fontSizes": [
+				{ "name": "Small", "slug": "small", "size": "clamp(0.76rem, 0.72rem + 0.2vw, 0.88rem)" },
+				{ "name": "Medium", "slug": "medium", "size": "clamp(0.94rem, 0.9rem + 0.2vw, 1.06rem)" },
+				{ "name": "Large", "slug": "large", "size": "clamp(1.1rem, 1rem + 0.35vw, 1.3rem)" },
+				{ "name": "Display", "slug": "display", "size": "clamp(2rem, 1.5rem + 3vw, 4.35rem)" }
+			]
+		},
+		"spacing": {
+			"spacingSizes": [
+				{ "name": "Small", "slug": "20", "size": "0.75rem" },
+				{ "name": "Medium", "slug": "40", "size": "1.25rem" },
+				{ "name": "Large", "slug": "60", "size": "2rem" },
+				{ "name": "X-Large", "slug": "80", "size": "3.5rem" }
+			],
+			"units": [ "px", "rem", "%", "vw" ]
+		},
+		"blocks": {
+			"core/button": { "border": { "radius": true } }
+		}
+	},
+	"styles": {
+		"color": { "background": "#FCFBF7", "text": "#252A28" },
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--ibm-plex-sans)",
+			"fontSize": "clamp(0.94rem, 0.9rem + 0.2vw, 1.06rem)",
+			"lineHeight": "1.65"
+		},
+		"elements": {
+			"heading": {
+				"color": { "text": "#064D2C" },
+				"typography": { "fontFamily": "var(--wp--preset--font-family--eb-garamond)", "fontWeight": "600", "lineHeight": "1.08" }
+			},
+			"link": { "color": { "text": "#00843D" } }
+		}
+	}
+}

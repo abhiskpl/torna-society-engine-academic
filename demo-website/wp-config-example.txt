@@ -1,0 +1,17 @@
+<?php
+// Example definitions only. Add appropriate lines to the existing wp-config.php
+// before the stop-editing comment. Never replace the site's configuration.
+
+// Optional initial Guided Evaluation account mappings.
+// Replace each 0 with the ID of an existing, eligible WordPress account.
+// Zero leaves the corresponding entry unavailable.
+define( 'TORNA_EVALUATION_ADMIN_USER_ID', 0 );
+define( 'TORNA_EVALUATION_AUTO_USER_IDS', array(
+    'core'      => 0,
+    'manager'   => 0,
+    'committee' => 0,
+    'owner'     => 0,
+) );
+
+// Apply after installing and configuring the theme and plugins.
+define( 'DISALLOW_FILE_MODS', true );

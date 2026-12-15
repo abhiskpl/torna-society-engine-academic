@@ -1,0 +1,175 @@
+<!-- wp:template-part {"slug":"header","area":"header","tagName":"header","className":"torna-sticky-header"} /-->
+<!-- wp:group {"tagName":"main","className":"guide-page","layout":{"type":"default"}} -->
+<main class="wp-block-group guide-page" id="main-content">
+<!-- wp:html -->
+<div class="guide-intro">
+  <p class="guide-eyebrow">Torna Society Engine</p>
+  <h1>User Guide</h1>
+  <p>Explore Torna Society Engine through five user roles and discover how the application supports society management, financial operations and data analytics.</p>
+</div>
+
+<section class="guide-section guide-start" aria-labelledby="guide-start-title">
+  <h2 id="guide-start-title">Getting Started</h2>
+  <ol>
+    <li>Select an evaluation role on the homepage.</li>
+    <li>Enter the password provided in the project report if accessing Administrator.</li>
+    <li>Click <strong>Launch Application</strong>.</li>
+  </ol>
+  <p>Other demonstration roles are accessible automatically.</p>
+</section>
+
+<section class="guide-section" aria-labelledby="guide-module-matrix-title">
+  <details class="guide-disclosure">
+    <summary id="guide-module-matrix-title">Role–Module Access Matrix</summary>
+    <div class="guide-table-scroll" role="region" aria-label="Role–Module Access Matrix, horizontally scrollable" tabindex="0">
+      <table class="guide-table guide-matrix" data-guide-matrix>
+        <caption class="guide-sr-only">Role–Module Access Matrix</caption>
+        <thead><tr><th scope="col">Module</th><th scope="col" data-role-col="administrator"><abbr title="Administrator">Admin</abbr></th><th scope="col" data-role-col="core"><abbr title="Core Committee">Core</abbr></th><th scope="col" data-role-col="manager">Manager</th><th scope="col" data-role-col="committee">Committee</th><th scope="col" data-role-col="owner">Owner</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Society Dashboard</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Owners &amp; Flats Management</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Maintenance Rates</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Optional Components</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Maintenance Bills</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td></tr>
+          <tr><th scope="row">Payments</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td></tr>
+          <tr><th scope="row">Flat Ledger</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td></tr>
+          <tr><th scope="row">Expenses</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Data Upload</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Financial Reports</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Society Analytics</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">My Profile</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="available" aria-label="Available">✓</td></tr>
+          <tr><th scope="row">My Flat</th><td data-role-col="administrator" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="core" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="manager" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="committee" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="owner" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+  <details class="guide-disclosure">
+    <summary>Role–Action Permission Matrix</summary>
+    <div class="guide-table-scroll" role="region" aria-label="Role–Action Permission Matrix, horizontally scrollable" tabindex="0">
+      <table class="guide-table guide-matrix" data-guide-matrix>
+        <caption class="guide-sr-only">Role–Action Permission Matrix</caption>
+        <thead><tr><th scope="col">Operation</th><th scope="col" data-role-col="administrator"><abbr title="Administrator">Admin</abbr></th><th scope="col" data-role-col="core"><abbr title="Core Committee">Core</abbr></th><th scope="col" data-role-col="manager">Manager</th><th scope="col" data-role-col="committee">Committee</th><th scope="col" data-role-col="owner">Owner</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">View society-wide records</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Manage flats and owners</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Assign ownership</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Configure maintenance rates</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Generate bills</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Edit bill components</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Publish bills</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Manage payments</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Manage advances</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Record expenses</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">Access CSV import facilities</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="available" aria-label="Available">✓</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">View financial reports</th><td data-role-col="administrator" data-access="available" aria-label="Available">✓</td><td data-role-col="core" data-access="available" aria-label="Available">✓</td><td data-role-col="manager" data-access="restricted" aria-label="Restricted">—</td><td data-role-col="committee" data-access="available" aria-label="Available">✓</td><td data-role-col="owner" data-access="restricted" aria-label="Restricted">—</td></tr>
+          <tr><th scope="row">View associated flat records</th><td data-role-col="administrator" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="core" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="manager" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="committee" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td><td data-role-col="owner" data-access="conditional" aria-label="Conditional or associated-flat access">◐</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="guide-legend"><strong>Legend:</strong> ✓ Available · — Restricted · ◐ Conditional or associated-flat access.</p>
+  </details>
+  <p>CSV export and printing options are available where provided within accessible modules. Owners can access their associated flat records through My Flat.</p>
+</section>
+
+<section class="guide-section" aria-labelledby="guide-role-title">
+  <h2 id="guide-role-title">Explore by Role</h2>
+  <p>Select your role to view its quick reference.</p>
+  <div class="guide-role-picker">
+    <label for="guide-role-select">Select evaluation role</label>
+    <select id="guide-role-select" data-guide-role-picker>
+      <option value="administrator" selected>Administrator</option>
+      <option value="core">Core Committee</option>
+      <option value="manager">Manager</option>
+      <option value="committee">Committee Member</option>
+      <option value="owner">Owner</option>
+    </select>
+  </div>
+
+  <section class="guide-role-panel" data-guide-role-panel="administrator" aria-labelledby="guide-administrator-title">
+    <h3 id="guide-administrator-title">Administrator</h3>
+    <p>Comprehensive application administration and society management.</p>
+    <div class="guide-table-scroll" role="region" aria-label="Administrator quick reference" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Module</th><th scope="col">What you can do</th><th scope="col">What the system delivers</th></tr></thead><tbody>
+      <tr><th scope="row">Dashboard</th><td>Review society performance</td><td>Financial KPIs and analytics</td></tr><tr><th scope="row">Setup</th><td>Manage flats and ownership</td><td>Organized ownership records</td></tr><tr><th scope="row">Maintenance Rates</th><td>Configure billing components</td><td>Billing configuration</td></tr><tr><th scope="row">Maintenance Bills</th><td>Generate, edit and publish bills</td><td>Maintenance demand records</td></tr><tr><th scope="row">Payments</th><td>Manage collections and advances</td><td>Allocations, receipts and ledgers</td></tr><tr><th scope="row">Expenses</th><td>Manage expenditure</td><td>Expense records and analysis</td></tr><tr><th scope="row">Data Upload</th><td>Access CSV import facilities</td><td>Structured data processing</td></tr><tr><th scope="row">Reports</th><td>Review financial reports</td><td>Financial insights and comparisons</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="guide-role-panel" data-guide-role-panel="core" aria-labelledby="guide-core-title" hidden>
+    <h3 id="guide-core-title">Core Committee</h3>
+    <p>Manage society operations and oversee financial performance.</p>
+    <div class="guide-table-scroll" role="region" aria-label="Core Committee quick reference" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Module</th><th scope="col">What you can do</th><th scope="col">What the system delivers</th></tr></thead><tbody>
+      <tr><th scope="row">Dashboard</th><td>Monitor society performance</td><td>KPIs and analytical insights</td></tr><tr><th scope="row">Setup</th><td>Manage flats and ownership</td><td>Ownership records and history</td></tr><tr><th scope="row">Maintenance Rates</th><td>Configure maintenance charges</td><td>Billing configuration</td></tr><tr><th scope="row">Maintenance Bills</th><td>Generate, review and publish bills</td><td>Maintenance demand records</td></tr><tr><th scope="row">Payments</th><td>Manage collections and advances</td><td>Allocations and flat ledgers</td></tr><tr><th scope="row">Expenses</th><td>Manage expenditure</td><td>Expense analysis</td></tr><tr><th scope="row">Data Upload</th><td>Access CSV import facilities</td><td>Structured data processing</td></tr><tr><th scope="row">Reports</th><td>Review financial performance</td><td>Financial summaries and comparisons</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="guide-role-panel" data-guide-role-panel="manager" aria-labelledby="guide-manager-title" hidden>
+    <h3 id="guide-manager-title">Manager</h3>
+    <p>Manage maintenance billing, collections and operational records.</p>
+    <div class="guide-table-scroll" role="region" aria-label="Manager quick reference" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Module</th><th scope="col">What you can do</th><th scope="col">What the system delivers</th></tr></thead><tbody>
+      <tr><th scope="row">Dashboard</th><td>Review society performance</td><td>Financial KPIs and trends</td></tr><tr><th scope="row">Maintenance Rates</th><td>Configure maintenance charges</td><td>Billing configuration</td></tr><tr><th scope="row">Maintenance Bills</th><td>Generate, review and publish bills</td><td>Maintenance demand records</td></tr><tr><th scope="row">Payments</th><td>Manage collections and advances</td><td>Allocations, receipts and ledgers</td></tr><tr><th scope="row">Expenses</th><td>Record and review expenses</td><td>Expenditure summaries</td></tr><tr><th scope="row">Data Upload</th><td>Access CSV import facilities</td><td>Structured data processing</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="guide-role-panel" data-guide-role-panel="committee" aria-labelledby="guide-committee-title" hidden>
+    <h3 id="guide-committee-title">Committee Member</h3>
+    <p>Monitor society operations and support informed committee decisions.</p>
+    <div class="guide-table-scroll" role="region" aria-label="Committee Member quick reference" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Module</th><th scope="col">What you can do</th><th scope="col">What the system delivers</th></tr></thead><tbody>
+      <tr><th scope="row">Dashboard</th><td>Review society performance</td><td>Financial KPIs and insights</td></tr><tr><th scope="row">Maintenance Rates</th><td>Review maintenance settings</td><td>Billing configuration</td></tr><tr><th scope="row">Maintenance Bills</th><td>Review maintenance bills</td><td>Maintenance demand records</td></tr><tr><th scope="row">Expenses</th><td>Review expenditure</td><td>Expense analysis</td></tr><tr><th scope="row">Data Upload</th><td>Explore CSV import facilities</td><td>Structured data processing</td></tr><tr><th scope="row">Reports</th><td>Review financial reports</td><td>Financial comparisons and insights</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section class="guide-role-panel" data-guide-role-panel="owner" aria-labelledby="guide-owner-title" hidden>
+    <h3 id="guide-owner-title">Owner</h3>
+    <p>Access your associated flat records and maintenance account information.</p>
+    <div class="guide-table-scroll" role="region" aria-label="Owner quick reference" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Module</th><th scope="col">What you can do</th><th scope="col">What the system delivers</th></tr></thead><tbody>
+      <tr><th scope="row">My Flat</th><td>Review flat details</td><td>Flat-specific financial summary</td></tr><tr><th scope="row">Ownership History</th><td>Review ownership records</td><td>Historical ownership information</td></tr><tr><th scope="row">Maintenance Bills</th><td>View maintenance bills</td><td>Billed, paid and outstanding amounts</td></tr><tr><th scope="row">Payments</th><td>Review payment history</td><td>Transaction details</td></tr><tr><th scope="row">Flat Ledger</th><td>Review financial transactions</td><td>Debit, credit and balance information</td></tr><tr><th scope="row">My Profile</th><td>Review personal information</td><td>Profile and document records</td></tr><tr><th scope="row">Notices</th><td>View applicable notices</td><td>Society communications</td></tr>
+    </tbody></table></div>
+    <p>If multiple flats are associated with your account, select the relevant flat.</p>
+  </section>
+</section>
+
+<section class="guide-section guide-conditional" data-guide-analytics aria-labelledby="guide-analytics-title">
+  <h2 id="guide-analytics-title">Key Analytics to Explore</h2>
+  <p>Available to Administrator, Core Committee, Manager and Committee Member through the society dashboard.</p>
+  <div class="guide-table-scroll" role="region" aria-label="Key analytics and their purpose" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Analytics</th><th scope="col">What it helps you understand</th></tr></thead><tbody>
+    <tr><th scope="row">Demand vs Collection</th><td>Maintenance recovery performance</td></tr><tr><th scope="row">Ownership Performance</th><td>Collection performance by ownership category</td></tr><tr><th scope="row">Outstanding Dues Ageing</th><td>Long-standing maintenance arrears</td></tr><tr><th scope="row">Expense Analysis</th><td>Expenditure distribution</td></tr><tr><th scope="row">Historical Trends</th><td>Financial performance over time</td></tr><tr><th scope="row">Financial-Year Summary</th><td>Performance across financial years</td></tr><tr><th scope="row">Collection Forecast</th><td>Indicative future collections</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="guide-section guide-conditional" data-guide-owner-info aria-labelledby="guide-owner-info-title" hidden>
+  <h2 id="guide-owner-info-title">Owner Financial Information</h2>
+  <div class="guide-table-scroll" role="region" aria-label="Owner financial indicator meanings" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Indicator</th><th scope="col">Meaning</th></tr></thead><tbody>
+    <tr><th scope="row">Total Billed</th><td>Maintenance charges raised</td></tr><tr><th scope="row">Total Paid</th><td>Payments allocated against bills</td></tr><tr><th scope="row">Outstanding Dues</th><td>Pending maintenance obligations</td></tr><tr><th scope="row">Advance Balance</th><td>Available advance payments</td></tr><tr><th scope="row">Net Position</th><td>Outstanding balance after considering advances</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="guide-section" aria-labelledby="guide-faq-title">
+  <h2 id="guide-faq-title">Frequently Asked Questions</h2>
+  <div class="guide-faq">
+    <details><summary>Do I need to register?</summary><p>No. Existing demonstration accounts are provided.</p></details>
+    <details><summary>Can I explore different roles?</summary><p>Yes. Log out, return to the homepage and select another role.</p></details>
+    <details><summary>Is this actual society data?</summary><p>No. This academic demonstration uses synthetic data.</p></details>
+    <details><summary>Why are some modules unavailable?</summary><p>Module availability depends on the selected role.</p></details>
+  </div>
+</section>
+
+<section class="guide-section" aria-labelledby="guide-troubleshooting-title">
+  <details class="guide-disclosure">
+    <summary id="guide-troubleshooting-title">Troubleshooting</summary>
+    <div class="guide-table-scroll" role="region" aria-label="Troubleshooting guidance" tabindex="0"><table class="guide-table"><thead><tr><th scope="col">Issue</th><th scope="col">Suggested action</th></tr></thead><tbody>
+      <tr><th scope="row">Unable to sign in as Administrator</th><td>Verify the password provided in the project report.</td></tr><tr><th scope="row">Incorrect role selected</th><td>Log out and select the intended role.</td></tr><tr><th scope="row">Page not loading correctly</th><td>Refresh the page or reopen the homepage.</td></tr><tr><th scope="row">Module unavailable</th><td>Refer to the Role–Module Access Matrix.</td></tr>
+    </tbody></table></div>
+  </details>
+</section>
+
+<section class="guide-section guide-note" aria-labelledby="guide-evaluation-note-title">
+  <h2 id="guide-evaluation-note-title">Evaluation Note</h2>
+  <p>Explore existing records, dashboards and reports freely. Avoid unnecessary changes to preserve the shared demonstration dataset.</p>
+  <div class="guide-actions">
+    <a class="guide-button" href="/#evaluation">Launch Application <span aria-hidden="true">→</span></a>
+    <a class="guide-back-link" href="/#home">Back to Home</a>
+  </div>
+</section>
+<!-- /wp:html -->
+</main>
+<!-- /wp:group -->
+<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"footer","className":"torna-site-footer"} /-->
