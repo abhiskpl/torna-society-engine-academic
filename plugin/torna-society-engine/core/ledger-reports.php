@@ -184,7 +184,7 @@ function torna_get_outstanding_dues_report() {
         JOIN $bills b
             ON b.flat_id = f.flat_id
            AND b.is_active = 1
-           AND b.bill_status IN ('published','partially_paid','overdue')
+           AND b.bill_status IN ('published','partially_paid','paid','overdue')
         LEFT JOIN (SELECT bill_id, SUM(allocated_amount) AS allocated_amount FROM $allocs WHERE is_active = 1 GROUP BY bill_id) x
             ON x.bill_id = b.bill_id
         WHERE f.is_active = 1

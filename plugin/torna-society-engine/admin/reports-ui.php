@@ -379,6 +379,7 @@ function torna_report_outstanding_page() {
     echo '<div class="wrap">';
     echo '<div class="torna-app-shell">';
     echo '<h1>Outstanding Dues</h1>';
+    echo '<p>Shows only flats with outstanding balances. Billed and allocated payment totals exclude fully settled flats.</p>';
 
     torna_render_reports_tabs();
 
@@ -426,17 +427,17 @@ function torna_report_outstanding_page() {
     echo '<div class="torna-metric-grid" style="margin-top:1.5rem;">';
 
     echo '<div class="torna-metric-card torna-metric-highlight">';
-    echo '<div class="torna-metric-label">Total Billed</div>';
+    echo '<div class="torna-metric-label">Billed Amount — Flats with Dues</div>';
     echo '<div class="torna-metric-value">₹' . number_format($total_billed,2) . '</div>';
     echo '</div>';
 
     echo '<div class="torna-metric-card torna-metric-success">';
-    echo '<div class="torna-metric-label">Total Paid</div>';
+    echo '<div class="torna-metric-label">Allocated Payments — Flats with Dues</div>';
     echo '<div class="torna-metric-value">₹' . number_format($total_paid,2) . '</div>';
     echo '</div>';
 
     echo '<div class="torna-metric-card">';
-    echo '<div class="torna-metric-label">Total Outstanding</div>';
+    echo '<div class="torna-metric-label">Total Outstanding Dues</div>';
     echo '<div class="torna-metric-value" style="color:var(--torna-danger);">
             ₹' . number_format($total_outstanding,2) . '
           </div>';
@@ -452,8 +453,8 @@ function torna_report_outstanding_page() {
     echo '<thead>
             <tr>
                 <th>Flat</th>
-                <th>Billed</th>
-                <th>Paid</th>
+                <th>Total Billed</th>
+                <th>Allocated Payments</th>
                 <th>Outstanding</th>
             </tr>
           </thead><tbody>';
@@ -466,8 +467,8 @@ function torna_report_outstanding_page() {
 
         echo '<tr style="background:' . esc_attr($bg) . ';">';
         echo '<td data-label="Flat"><strong>' . esc_html($r->flat_number) . '</strong></td>';
-        echo '<td data-label="Billed">₹' . number_format($r->total_billed,2) . '</td>';
-        echo '<td data-label="Paid">₹' . number_format($r->total_paid,2) . '</td>';
+        echo '<td data-label="Total Billed">₹' . number_format($r->total_billed,2) . '</td>';
+        echo '<td data-label="Allocated Payments">₹' . number_format($r->total_paid,2) . '</td>';
         echo '<td data-label="Outstanding" style="color:' . esc_attr($color) . ';font-weight:600;">
                 ₹' . number_format($r->outstanding,2) . '
               </td>';

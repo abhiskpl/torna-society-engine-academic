@@ -1195,29 +1195,8 @@ function torna_handle_outstanding_dues_csv_export() {
 }
 
 function torna_export_outstanding_dues_csv() {
-    global $wpdb;
-
-    $bills = $wpdb->prefix . 'torna_maintenance_bills';
-    $flats = $wpdb->prefix . 'torna_flats';
-
-    $rows = $wpdb->get_results(
-        "
-        SELECT
-            f.flat_number,
-            SUM(b.total_amount) AS total_billed,
-            COALESCE(SUM(x.allocated_amount),0) AS total_paid,
-            SUM(GREATEST(b.total_amount-COALESCE(x.allocated_amount,0),0)) AS outstanding
-        FROM $bills b
-        JOIN $flats f ON f.flat_id = b.flat_id
-        LEFT JOIN (SELECT bill_id,SUM(allocated_amount) allocated_amount FROM {$wpdb->prefix}torna_payment_allocations WHERE is_active=1 GROUP BY bill_id) x ON x.bill_id=b.bill_id
-        WHERE b.is_active = 1
-          AND b.bill_status IN ('published','partially_paid','paid','overdue')
-        GROUP BY f.flat_id
-        HAVING (total_billed - total_paid) > 0
-        ORDER BY f.flat_number+0
-        ",
-        ARRAY_A
-    );
+    // Use the same bill, flat, and allocation filters as the on-screen report.
+    $rows = torna_get_outstanding_dues_report();
 
     header( 'Content-Type: text/csv; charset=utf-8' );
     header( 'Content-Disposition: attachment; filename=torna-outstanding-dues.csv' );
@@ -1234,10 +1213,10 @@ function torna_export_outstanding_dues_csv() {
 
     foreach ( $rows as $row ) {
         fputcsv( $output, [
-            torna_reports_csv_text( $row['flat_number'] ),
-            $row['total_billed'],
-            $row['total_paid'],
-            $row['outstanding'],
+            torna_reports_csv_text( $row->flat_number ),
+            $row->total_billed,
+            $row->total_paid,
+            $row->outstanding,
         ] );
     }
 
